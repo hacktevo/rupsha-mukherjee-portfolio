@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a project from Rupsha Mukherjee’s fashion design portfolio.">
+  <title>Project — Rupsha Mukherjee</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner shell">
+      <a class="brand" href="index.html" aria-label="Rupsha Mukherjee home"><span class="brand-mark">RM<span>.</span></span><span class="brand-name">Rupsha Mukherjee</span></a>
+      <nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#about">About</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell detail-page">
+    <a class="back-link" href="index.html#work">← All projects</a>
+    <div class="detail-intro">
+      <p class="eyebrow" id="project-category"></p>
+      <h1 id="project-title">Project</h1>
+      <p id="project-description"></p>
+    </div>
+    <div id="gallery" class="gallery" aria-label="Project gallery"></div>
+    <div id="next-project" class="next-project"></div>
+    <noscript><p>Please enable JavaScript to view the project galleries, or <a href="index.html#work">return to selected work</a>.</p></noscript>
+  </main>
+  <footer class="site-footer shell"><span>© Rupsha Mukherjee</span><a href="#main">Back to top ↑</a></footer>
+  <dialog id="lightbox" aria-label="Project image viewer">
+    <div class="lightbox-inner">
+      <div class="lightbox-top"><span id="lightbox-count" aria-live="polite"></span><button type="button" id="close-viewer" aria-label="Close image viewer">Close ×</button></div>
+      <div class="lightbox-stage"><button type="button" id="prev-image" aria-label="Previous image">←</button><img id="lightbox-image" alt=""><button type="button" id="next-image" aria-label="Next image">→</button></div>
+      <p id="lightbox-caption"></p>
+    </div>
+  </dialog>
+</body>
+</html>
